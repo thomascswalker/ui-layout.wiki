@@ -3,7 +3,7 @@
 ## Hierarchy
 
 GUI layouts can be thought of as a tree structure, with branches
-and leaves of the tree reperesenting the various elements within a GUI.
+and leaves of the tree representing the various elements within a GUI.
 
 <div style="display: flex;">
   <div style="flex: 1; padding-right: 10px;">
